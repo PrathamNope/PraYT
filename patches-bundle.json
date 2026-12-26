@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-26T06:27:06",
-  "description": "## 1.0.0 (2026-12-26)\n\n### ✨ New Features\n\n* add shorts limit ([c5487c3](https://github.com/PrathamNope/PraYT/commit/c5487c3fc45e542cee4ad7489fe488e671343488))",
-  "download_url": "https://github.com/PrathamNope/PraYT/releases/download/v1.0.0/patches-1.0.0.mpp",
+  "created_at": "2026-12-26T06:43:53",
+  "description": "## [1.1.0](https://github.com/PrathamNope/PraYT/compare/v1.0.0...v1.1.0) (2026-12-26)\n\n### ✨ New Features\n\n* add shorts limit patch ([85a02d3](https://github.com/PrathamNope/PraYT/commit/85a02d38ca591cfa4b8fd11327f8155b216f0ba0))",
+  "download_url": "https://github.com/PrathamNope/PraYT/releases/download/v1.1.0/patches-1.1.0.mpp",
   "signature_download_url": "",
-  "version": "1.0.0"
+  "version": "1.1.0"
 }
