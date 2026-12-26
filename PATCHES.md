@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0** (`main`) · **1 patch** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.0** (`main`) · **2 patches** across **2 apps** · back to [README](README.md)
 
 ---
 
@@ -11,5 +11,13 @@
 | Patch | Details |
 |---|---|
 | **Example Patch** | Example patch to start with. |
+
+---
+
+## YouTube (com.google.android.youtube)
+
+| Patch | Details |
+|---|---|
+| **Shorts daily limit** | Shorts ko din mein 10 minute tak limit karta hai. |
 
 ---
